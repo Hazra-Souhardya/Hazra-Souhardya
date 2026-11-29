@@ -5,76 +5,119 @@
   <img src="D  Y  A.svg" width="275" />
 </p>
 
-<!-- Intro -->
+<!-- Professional Title -->
 <p align="center">
-  Hello World! <br>
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30" valign="middle"> <br>
-  I'm Souhardya
+  <img src="https://readme-typing-svg.demolab.com?font=Arial+Black&size=24&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&width=600&lines=Full-Stack+AI+Engineer" />
+  <br/>
+  <strong>Software Developer</strong>
+</p>
+<p align="center">
+  Building scalable applications, LLM-powered products and intelligent agentic systems.
 </p>
 
-<!-- Typing About -->
+<!-- Welcome -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=👨‍💻;Welcome+to+my+GitHub+Profile!;Learning!;Exploring!;Upgrading!;😎&font=Fira%20Code&center=true&width=390&height=60&duration=3000&pause=1500">
+  👋 Welcome to my GitHub profile!
+</p>
+
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&repeat=true&width=650&height=55&lines=Building+Full-Stack+Applications;Exploring+Agentic+AI+%26+LLMs;Developing+Intelligent+AI+Systems;Learning.+Building.+Evolving." alt="Typing SVG" />
 </p>
 
 <!-- Coder GIF -->
 <img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
-<!-- Profile Views -->
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Hazra-Souhardya&label=Profile%20Views&color=blue&style=flat" alt="Profile-Views" /> </p>
-
 <!-- About -->
-<p>
+<h2 align="left">👨‍💻 About Me</h2>
+
+<p align="left">
+
+- 💼 Software Developer focused on full-stack product development and AI-powered applications.
   
-- 👋 Hi, I'm Souhardya Hazra
+- 💻 Experienced in frontend and backend development, database management, feature enhancements and application development.
 
-- 👨‍💻 Coding
+- 🤖 Worked on developing LLM-powered product features, including intelligent chatbots, AI-driven recommendations, content generation and automated content review systems.
 
-- 🎮 Gaming
+- 📚 Exploring RAG, embeddings, text chunking, semantic search and contextual retrieval.
 
-- 🎧 Music 🎶🎵
+- 🔗 Worked with agentic AI workflows, function calling, tool integration, conversation memory and multi-agent systems.
 
-- 👀 I'm interested in Science, Computers and Machines
+- 🔌 Experienced in extending and modularizing MCP servers, developing custom tools and integrating external APIs for AI-driven tool execution.
 
-- 📍 Location - Earth 🌏
-  
-- 🔭 Learning - Exploring - Upgrading 😎
-</p>
-<br><br>
+- 🛠️ Familiar with Docker, Kubernetes, database migrations and application deployment workflows.
 
-<!-- Languages and Tools -->
-<p align="center">⚙️Languages and Tools⚙️</p>
-<p align="center">
-<img src="https://github.com/abrahamcalf/programming-languages-logos/blob/master/src/c/c_256x256.png" alt="c" width="50" height="50"/> &nbsp;
-<img src="https://github.com/abrahamcalf/programming-languages-logos/blob/master/src/cpp/cpp_256x256.png" alt="cpp" width="50" height="50"/> &nbsp;
-<img src="https://github.com/abrahamcalf/programming-languages-logos/blob/master/src/java/java_256x256.png" alt="java" width="50" height="50"/> &nbsp;
-<img src="https://github.com/abrahamcalf/programming-languages-logos/blob/master/src/python/python_256x256.png" alt="python" width="50" height="50"/> &nbsp;
-<img src = "https://w7.pngwing.com/pngs/525/959/png-transparent-microsoft-azure-sql-database-microsoft-sql-server-cloud-computing-text-trademark-logo.png" alt="sql" width="60" height="50"/> &nbsp;
-<img src="https://github.com/abrahamcalf/programming-languages-logos/blob/master/src/html/html_256x256.png" alt="html5" width="60" height="60"/>
-<img src="https://github.com/abrahamcalf/programming-languages-logos/blob/master/src/css/css_256x256.png" alt="css3" width="50" height="50"/> &nbsp;
-<img src = "https://github.com/abrahamcalf/programming-languages-logos/blob/master/src/javascript/javascript_256x256.png" alt="js" width="50" height="50"/>
-<br> <br> &nbsp; &nbsp; &nbsp;
-&nbsp; <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpZJ3P4FMOFwSm_1Z63tWuZR9czntd7cDqIQ&usqp=CAU" alt="an" width="50" height="50"/> &nbsp; &nbsp; &nbsp;
-<img src = "https://yt3.googleusercontent.com/_q52i8bUAEvcb7JR4e-eNTv23y2A_wg5sCz0NC0GrGtcw1CRMWJSOPVHUDh_bngD0q4gMvVeoA=s900-c-k-c0x00ffffff-no-rj" alt="vsc" width="50" height="50"/>
-<img src = "https://jupyter.org/assets/share.png" alt="jn" width="90" height="50"/>
+- 🚀 Interested in building scalable software, intelligent applications and practical AI-powered solutions.
+
 </p>
 <br>
 
-<!-- Top Languages -->
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Hazra-Souhardya&show_icons=true&locale=en&layout=donut&theme=tokyonight" alt="Stats"/>
+<!-- Currently Exploring -->
+<h2 align="left">🌱 Currently Exploring</h2>
+
+- 🧩 Advanced Agentic AI architectures and autonomous workflows.
+
+- 🔌 MCP ecosystem and advanced AI tool integrations.
+
+- 🧠 Advanced RAG techniques and knowledge retrieval.
+
+- 🏗️ System design and scalable backend architectures.
+
+- ⚡ Building reliable, production-ready AI-powered applications.
+
+<br>
+
+<!-- Technologies & Tools -->
+<h2 align="left">⚙️ Technologies & Tools</h2>
+
+<p align="left">
+  <strong>Programming Languages:</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" />
 </p>
 
-<!-- GitHub Statistics -->
-<p align="center">📊GitHub Statistics📊</p>
-
-<!-- GitHub-Stats -->
-<p align="Center">
-<img src="https://github-readme-stats.vercel.app/api?username=Hazra-Souhardya&show_icons=true&locale=en&theme=tokyonight" alt="Stats"/>
-<br> <br>
-
-<!-- Streak-Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Hazra-Souhardya&&theme=tokyonight" alt="Stats"/>
+<p align="left">
+  <strong>Frontend:</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,angular,d3" />
 </p>
+
+<p align="left">
+  <strong>Backend:</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+<p align="left">
+  <strong>Databases:</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/neo4j/018BFF" width="48" height="48" alt="Neo4j"/>
+</p>
+
+<p align="left">
+  <strong>DevOps:</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
+</p>
+
+<p align="left">
+  <strong>Testing & API Development:</strong><br/><br/>
+  <img src="https://cdn.simpleicons.org/cypress/69D3A7" width="48" height="48" alt="Cypress"/>
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/microsoft/playwright/main/packages/dashboard/public/playwright-logo.svg" width="48" height="48" alt="Playwright"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postman/FF6C37" width="48" height="48" alt="Postman"/>
+</p>
+
+<p align="left">
+  <strong>Developer Tools:</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,gitlab" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" height="48" alt="Jupyter"/>
+</p>
+
+<p align="left">
+  <strong>Operating Systems:</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=ubuntu,windows" />
+</p>
+<br>
 
 <!-- Repositories and Projects -->
 <p align="center">📖Repositories and Projects📖</p>
@@ -103,30 +146,3 @@
 <p align="center">
 <img src=https://github.com/Hazra-Souhardya/Hazra-Souhardya/blob/output/github-contribution-grid-snake-dark.svg>
 </p>
-
-<!--
-### Hi there 👋
-**Hazra-Souhardya/Hazra-Souhardya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-- 👋 Hi, I’m @Hazra-Souhardya
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
--->
-
-<!---
-Hazra-Souhardya/Hazra-Souhardya is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
