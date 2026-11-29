@@ -25,9 +25,6 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&repeat=true&width=650&height=55&lines=Building+Full-Stack+Applications;Exploring+Agentic+AI+%26+LLMs;Developing+Intelligent+AI+Systems;Learning.+Building.+Evolving." alt="Typing SVG" />
 </p>
 
-<!-- Coder GIF -->
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
 <!-- About -->
 <h2 align="left">👨‍💻 About Me</h2>
 
@@ -146,3 +143,6 @@
 <p align="center">
 <img src=https://github.com/Hazra-Souhardya/Hazra-Souhardya/blob/output/github-contribution-grid-snake-dark.svg>
 </p>
+
+<!-- Coder GIF -->
+<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
