@@ -15,11 +15,6 @@
   Building scalable applications, LLM-powered products and intelligent agentic systems.
 </p>
 
-<!-- Welcome -->
-<p align="center">
-  👋 Welcome to my GitHub profile!
-</p>
-
 <!-- Typing Animation -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&repeat=true&width=650&height=55&lines=Building+Full-Stack+Applications;Exploring+Agentic+AI+%26+LLMs;Developing+Intelligent+AI+Systems;Learning.+Building.+Evolving." alt="Typing SVG" />
@@ -41,6 +36,8 @@
 - 🔌 Experienced in extending and modularizing MCP servers, developing custom tools and integrating external APIs for AI-driven tool execution.
 
 - 🛠️ Familiar with Docker, Kubernetes, database migrations and application deployment workflows.
+
+- 🧪 Experienced with test automation using Cypress and Playwright, with a focus on application quality and reliability.
 
 - 🚀 Interested in building scalable software, intelligent applications and practical AI-powered solutions.
 
