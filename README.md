@@ -26,9 +26,7 @@
 </p>
 
 <!-- About -->
-<h2 align="left">👨‍💻 About Me</h2>
-
-<p align="left">
+<h2>👨‍💻 About Me</h2>
 
 - 💼 Software Developer focused on full-stack product development and AI-powered applications.
   
@@ -46,11 +44,10 @@
 
 - 🚀 Interested in building scalable software, intelligent applications and practical AI-powered solutions.
 
-</p>
 <br>
 
 <!-- Currently Exploring -->
-<h2 align="left">🌱 Currently Exploring</h2>
+<h2>🌱 Currently Exploring</h2>
 
 - 🧩 Advanced Agentic AI architectures and autonomous workflows.
 
@@ -61,6 +58,23 @@
 - 🏗️ System design and scalable backend architectures.
 
 - ⚡ Building reliable, production-ready AI-powered applications.
+
+<br>
+
+<!-- Beyond the Code -->
+<h2>🎯 Beyond the Code</h2>
+
+- 💡 Building things, experimenting with new ideas and exploring new technologies.
+
+- ♟️ Playing chess and enjoying strategic challenges.
+
+- 🔬 Curious about science, computers, machines and how things work.
+
+- 📈 Exploring finance, stock markets and investment trends.
+
+- 🎮 Gaming and discovering new games.
+
+- 🚀 Exploring, learning and finding inspiration in things around me.
 
 <br>
 
@@ -145,4 +159,6 @@
 </p>
 
 <!-- Coder GIF -->
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<p align="center">
+  <img alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" />
+</p>
